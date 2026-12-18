@@ -3,10 +3,9 @@ class Solution {
         
         int total = numBottles;
         while(numBottles >= numExchange) {
-            int empty = numBottles - numExchange;
+            numBottles = numBottles - numExchange + 1;
             numExchange += 1;
             total += 1;
-            numBottles = empty + 1;
         }
         return total;
     }
